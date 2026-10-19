@@ -64,10 +64,10 @@ Every project below have a story and a purpose.
 > grading happens in the API route, and Supabase RLS ships with no public
 > policies. Opening DevTools gets you nothing.
 
-**In progress —** *Sulyap Lasalyano*, my undergraduate thesis: a web-based AR
+**In progress —** *Sulyap Lasalyano*, our undergraduate thesis: a web-based AR
 and computer vision system (YOLOv8, ONNX, MindAR, FastAPI) for museum
 engagement at the DLSU-D Presidents' Memorabilia Gallery. Private until it is
-defended.
+defended. Working with Justine Nicol Lagajino and Jose Uriel Ricafrente.
 
 ---
 
