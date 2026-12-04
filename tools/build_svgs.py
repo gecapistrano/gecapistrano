@@ -276,7 +276,7 @@ def footer():
 if __name__ == "__main__":
     open(os.path.join(OUT, "header.svg"), "w", encoding="utf-8").write(header())
     open(os.path.join(OUT, "footer.svg"), "w", encoding="utf-8").write(footer())
-    banner("FEATURED WORK", "featured-work.svg")
+    banner("FEATURED WORKS", "featured-work.svg")
     banner("BACKGROUND", "background.svg")
     banner("TOOLKIT", "toolkit.svg")
     for f in sorted(os.listdir(OUT)):
