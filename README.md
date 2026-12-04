@@ -135,4 +135,10 @@ Every project below has a story and a purpose.
 
 <br/>
 
+<picture><img src="assets/languages-title.svg" width="100%" alt="Most used languages"/></picture>
+
+<picture><img src="assets/languages.svg" width="100%" alt="Most used languages across my public projects: JavaScript 40.1%, TypeScript 35.1%, Python 16.6%, CSS 5.8%, HTML 2.2%"/></picture>
+
+<br/>
+
 <picture><img src="assets/footer.svg" width="100%" alt="Thanks for stopping by. Let's build something that matters."/></picture>
