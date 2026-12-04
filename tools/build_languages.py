@@ -11,10 +11,9 @@ averaged. The profile repo itself is skipped. Languages under 1% are grouped as 
 """
 import json
 import os
-import random
 import subprocess
 
-from build_svgs import CYAN, MUTED, SANS, MONO, defs_common, stars, svg, OUT, f1
+from build_svgs import MONO, svg, OUT, f1
 
 
 USER = "gecapistrano"
@@ -45,29 +44,25 @@ def shares():
 
 
 def chart(rows, n_repos):
-    W, ROW, TOP_Y = 1200, 46, 92
-    H = TOP_Y + ROW * len(rows) + 34
-    LABEL_X, BAR_X, BAR_MAX = 48, 220, 820        # bar track runs 220 -> 1040, value sits after the bar
+    """A small, transparent chart that sits under the Toolkit badges and reads on
+    GitHub's light and dark themes (one bar color, gray text, no background)."""
+    BAR, INK = "#1f8fc4", "#6e7781"               # both pass 3:1 on white and on GitHub dark
+    W, ROW, TOP_Y = 640, 24, 34
+    H = TOP_Y + ROW * len(rows)
+    LABEL_X, BAR_X, BAR_MAX = 0, 104, 456
     peak = rows[0][1]
-    rng = random.Random(11)
-    parts = [f"<defs>{defs_common(W, H)}"
-             f'<linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="{CYAN}" stop-opacity=".55"/>'
-             f'<stop offset="1" stop-color="{CYAN}"/></linearGradient></defs>'
-             f'<g clip-path="url(#card)"><rect width="{W}" height="{H}" fill="url(#bg)"/>{stars(rng, 30, W, H - 8)}',
-             f'<text x="{LABEL_X}" y="52" font-family="{MONO}" font-size="16" fill="{MUTED}">'
-             f'// share of code per project, averaged across {n_repos} public projects</text>']
+    parts = [f'<text x="{W / 2:g}" y="14" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{INK}">'
+             f'most used languages · across {n_repos} public projects</text>']
     for i, (name, v) in enumerate(rows):
         y = TOP_Y + i * ROW
-        w = max(6, BAR_MAX * v / peak)
-        delay = f1(0.2 + 0.15 * i)
+        w = max(4, BAR_MAX * v / peak)
         parts.append(
-            f'<text x="{LABEL_X}" y="{y + 19}" font-family="{SANS}" font-weight="700" font-size="19" fill="#eef1ff">{name}</text>'
-            f'<rect x="{BAR_X}" y="{y + 3}" width="{BAR_MAX}" height="22" rx="4" fill="#ffffff" fill-opacity=".05"/>'
-            f'<rect x="{BAR_X}" y="{y + 3}" width="{f1(w)}" height="22" rx="4" fill="url(#bar)">'
-            f'<animate attributeName="width" from="0" to="{f1(w)}" begin="{delay}s" dur="1.2s" fill="freeze" '
+            f'<text x="{LABEL_X}" y="{y + 9}" font-family="{MONO}" font-size="13" fill="{INK}">{name}</text>'
+            f'<rect x="{BAR_X}" y="{y}" width="{BAR_MAX}" height="8" rx="4" fill="{INK}" fill-opacity=".15"/>'
+            f'<rect x="{BAR_X}" y="{y}" width="{f1(w)}" height="8" rx="4" fill="{BAR}">'
+            f'<animate attributeName="width" from="0" to="{f1(w)}" begin="{f1(0.2 + 0.12 * i)}s" dur="1s" fill="freeze" '
             f'calcMode="spline" keySplines=".2 .8 .2 1" keyTimes="0;1"/></rect>'
-            f'<text x="{f1(BAR_X + w + 12)}" y="{y + 20}" font-family="{MONO}" font-size="17" fill="{MUTED}">{v * 100:.1f}%</text>')
-    parts.append(f'</g><rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="18" fill="none" stroke="{CYAN}" stroke-opacity=".25"/>')
+            f'<text x="{W}" y="{y + 9}" text-anchor="end" font-family="{MONO}" font-size="13" fill="{INK}">{v * 100:.1f}%</text>')
     label = "Most used languages: " + ", ".join(f"{n} {v * 100:.1f}%" for n, v in rows)
     return svg(W, H, label, "".join(parts))
 

@@ -279,6 +279,5 @@ if __name__ == "__main__":
     banner("FEATURED WORK", "featured-work.svg")
     banner("BACKGROUND", "background.svg")
     banner("TOOLKIT", "toolkit.svg")
-    banner("MOST USED LANGUAGES", "languages-title.svg")
     for f in sorted(os.listdir(OUT)):
         print(f, os.path.getsize(os.path.join(OUT, f)) // 1024, "KB")
