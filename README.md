@@ -102,7 +102,7 @@ Every project below has a story and a purpose.
 - 🥇 **1st place out of 100+ applicants**: Fix Finder, Henkel Hackathon PH 2026
 - 🌎 **HackPrinceton Fall 2026**: built Pebble at Princeton University, USA, an international 36-hour hackathon
 - 🎓 **Thesis defended**: Sulyap Lasalyano, a web AR museum guide for DLSU-D's library
-- 🏅 **Top 10 Finalist**: Agrain, UPLB ACSS Innovation Lab Hackathon
+- 🏅 **Top 10**: Agrain, UPLB ACSS Innovation Lab Hackathon
 - 🎤 **Best Presenter**: JASP Statistical Analysis Workshop, DLSU-D CICS Mathematics & Statistics Department
 - 🗣️ **TOEIC 940/990**: Professional Proficiency
 
