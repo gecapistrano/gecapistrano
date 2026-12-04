@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><img src="assets/header.svg" width="100%" alt="Gem Erien A. Capistrano, Computer Science (Intelligent Systems) at De La Salle University – Dasmariñas"/></picture>
+<picture><img src="assets/header.svg" width="100%" alt="Gem Erien A. Capistrano, Computer Science (Intelligent Systems)"/></picture>
 
 **Happy to build things that actually matter, solve a problem, or make life more exciting!**
 
@@ -106,9 +106,7 @@ Every project below has a story and a purpose.
 - 🎤 **Best Presenter**: JASP Statistical Analysis Workshop, DLSU-D CICS Mathematics & Statistics Department
 - 🗣️ **TOEIC 940/990**: Professional Proficiency
 
-Currently focused on machine learning, computer vision and augmented reality.
-Particularly interested in applying them in **aviation**, and always up for a
-**hackathon**, onsite or online, local or international!
+🌏 **Available for international placements**, ideally in the **United States**, **Singapore** or **Canada**.
 
 <br/>
 

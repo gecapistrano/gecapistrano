@@ -235,10 +235,10 @@ def header():
             + f'<text x="60" y="66" font-family="{MONO}" font-size="18" fill="{CYAN}">// hello, world. i\'m</text>'
             + name
             + f'<text x="60" y="284" font-family="{SANS}" font-weight="700" font-size="15" letter-spacing="3" fill="{MUTED}">'
-              f'COMPUTER SCIENCE · INTELLIGENT SYSTEMS · DLSU-D</text>'
+              f'COMPUTER SCIENCE · INTELLIGENT SYSTEMS</text>'
             + typing(60, 318, ["machine learning", "computer vision", "augmented reality", "3D on the web", "aviation tech"])
             + f'</g><rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="18" fill="none" stroke="{CYAN}" stroke-opacity=".25"/>')
-    return svg(W, H, "Gem Erien A. Capistrano: Computer Science (Intelligent Systems), DLSU-D", body)
+    return svg(W, H, "Gem Erien A. Capistrano: Computer Science (Intelligent Systems)", body)
 
 
 def banner(label, fname):
