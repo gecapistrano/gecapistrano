@@ -15,10 +15,10 @@
 
 <picture><img src="assets/background.svg" width="100%" alt="Background"/></picture>
 
-- 🏆 **1st place out of 878 teams**: AnimoMetrics, UN ESCAP-APCTT International Hackathon 2026 at IIT Bombay, India)
+- 🥇 **1st place out of 878 teams**: AnimoMetrics, UN ESCAP-APCTT International Hackathon 2026 at IIT Bombay, India)
 - 🥇 **1st place out of 443 teams**: SAGIP, PLDT AI in 30 Hours Hackathon 2026
 - 🥇 **1st place out of 100+ applicants**: Fix Finder, Henkel Hackathon PH 2026
-- 🌎 **HackPrinceton Fall 2026**: built Pebble at Princeton University, USA, an international 36-hour hackathon
+- 💻 **HackPrinceton Fall 2026**: Lead Pebble's development at Princeton University, USA, an international 36-hour hackathon
 - 🎓 **Thesis defended**: Sulyap Lasalyano, a web AR museum guide for DLSU-D's library
 - 🏅 **Top 10**: Agrain, UPLB ACSS Innovation Lab Hackathon
 - 🎤 **Best Presenter**: JASP Statistical Analysis Workshop, DLSU-D CICS Mathematics & Statistics Department
