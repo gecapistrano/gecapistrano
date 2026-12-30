@@ -15,7 +15,7 @@
 
 <picture><img src="assets/background.svg" width="100%" alt="Background"/></picture>
 
-- 🏆 **1st place out of 878 teams, International Hackathon Champion**: AnimoMetrics, UN ESCAP-APCTT International Hackathon 2026 (final at Techfest, IIT Bombay, India)
+- 🏆 **1st place out of 878 teams**: AnimoMetrics, UN ESCAP-APCTT International Hackathon 2026 at IIT Bombay, India)
 - 🥇 **1st place out of 443 teams**: SAGIP, PLDT AI in 30 Hours Hackathon 2026
 - 🥇 **1st place out of 100+ applicants**: Fix Finder, Henkel Hackathon PH 2026
 - 🌎 **HackPrinceton Fall 2026**: built Pebble at Princeton University, USA, an international 36-hour hackathon
