@@ -15,6 +15,7 @@
 
 <picture><img src="assets/background.svg" width="100%" alt="Background"/></picture>
 
+- 🏆 **1st place out of 878 teams, International Hackathon Champion**: AnimoMetrics, UN ESCAP-APCTT International Hackathon 2026 (final at Techfest, IIT Bombay, India)
 - 🥇 **1st place out of 443 teams**: SAGIP, PLDT AI in 30 Hours Hackathon 2026
 - 🥇 **1st place out of 100+ applicants**: Fix Finder, Henkel Hackathon PH 2026
 - 🌎 **HackPrinceton Fall 2026**: built Pebble at Princeton University, USA, an international 36-hour hackathon
@@ -31,6 +32,15 @@
 
 Every project below has a story and a purpose.
 
+**🏆 AnimoMetrics TRL Tool** · team project
+&nbsp;·&nbsp; `AI` `Technology Readiness Level`
+> **1st place out of 878 teams, UN ESCAP-APCTT International Hackathon 2026**
+> (2nd APCTT Hackathon: AI for Technology Readiness, final at Techfest, IIT Bombay,
+> India). An AI tool that assesses how ready a technology is for real-world use.
+> Every finalist built the same kind of system, so we focused on the user: we
+> interviewed users and designed the front end and pitch around their needs.
+> **My part:** front-end development and user research, competing onsite in Mumbai.
+> 
 **🥇 [SAGIP](https://sagipai.vercel.app/signin)** · team project
 &nbsp;·&nbsp; `Kotlin` `React` `AI triage`
 > **1st place out of 443 teams, PLDT AI in 30 Hours Hackathon 2026** (PLDT Enterprise,
